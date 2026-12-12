@@ -38,6 +38,9 @@ def generate_CS1_fdo(logger, doi_result):
     logger.info ("Update editors")
     ro.editors = [config.ROHUB_EDITOR]
 
+    logger.info ("Add community")
+    ro.add_community(config.COMMUNITY_ID)
+
     logger.info ("Adding relations")
     # Add the DOI publication as an external resource
     for file in doi_result["files_involved"]:
