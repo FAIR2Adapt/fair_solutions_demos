@@ -17,4 +17,4 @@ def get_claims(data):
 
 def fetch_claims_from_abstract(abstract: str) -> list[dict]:
     code, claims_text = get_claims(abstract)
-    return json.loads(claims_text)
+    return json.loads(claims_text)["claims"]
